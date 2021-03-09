@@ -128,10 +128,13 @@ ssh-copy-id -i ~/.ssh/id_rsa.pub meta@192.168.0.203
 
 在 Jetson 运行 `ssh-keygen`，参考：[Generating a new SSH key and adding it to the ssh-agent - GitHub Docs](https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)。
 
-将生成的 `id_rsa.pub` 传到 GitHub 上。如果想要让这个密钥拥有读写某一个 Repo 的权限，在这个 Repo 的 Settings 中加入密钥，并勾选上写入权限。
+将生成的 `/home/meta/.ssh/id_rsa.pub` 传到 GitHub 上。如果想要让这个密钥拥有读写某一个 Repo 的权限，在这个 Repo 的 Settings 中加入密钥，并勾选上写入权限。
 
 ![](resources/2019-07-10-12-05-32.png)
 
 如果是授权整个账号的读写权限（等同于保存了 GitHub 的账户密码），在账户 Settings 中加入密钥（这意味着此 Key 可用于访问账号能访问的所有 repo，注意安全风险）。
 
-配置密钥后再 `git clone`，则 push 的时候会自动使用这个密钥
+配置密钥后再 `git clone`，则 push 的时候会自动使用这个密钥。
+
+# 修改历史
+* 2020.3.9 liuzikai 初始版本
