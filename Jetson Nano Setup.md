@@ -82,9 +82,7 @@ TODO: image here
 ## 基础工具
 
 ```shell
-```
 sudo apt install -y vim curl
-```
 ```
 
 ## 屏幕键盘
