@@ -67,6 +67,9 @@ sudo apt install libboost1.74-dev
 
 # 安装Protocol Buffer
 
+Protocol Buffer是Google提供的一种数据序列化协议，Solais使用Protocol Buffer作为Solais主程序与Solais Terminal之间的通讯协议。
+
+我们用```snap```安装Protocol Buffer：
 ```bash
 sudo snap install protobuf --classic
 ```
